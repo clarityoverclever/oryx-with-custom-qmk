@@ -796,7 +796,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     break;
     case ST_MACRO_3:
     if (record->event.pressed) {
-        SEND_STRING(SS_DOWN(X_RSFT) SS_DELAY(25) SS_TAP(X_9))SS_DELAY(25) SS_TAP(X_1)SS_DELAY(25) SS_TAP(X_9)SS_DELAY(25) SS_TAP(X_0)SS_DELAY(25) SS_TAP(X_0)SS_DELAY(25) SS_UP(X_RSFT) SS_TAP(X_LEFT)SS_DELAY(25) SS_TAP(X_LEFT));
+        SEND_STRING(SS_DOWN(X_RSFT) SS_DELAY(25) SS_TAP(X_9)SS_DELAY(25) SS_TAP(X_1)SS_DELAY(25) SS_TAP(X_9)SS_DELAY(25) SS_TAP(X_0)SS_DELAY(25) SS_TAP(X_0)SS_DELAY(25) SS_UP(X_RSFT) SS_TAP(X_LEFT)SS_DELAY(25) SS_TAP(X_LEFT));
     }
     break;
     case ST_MACRO_4:
@@ -837,7 +837,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     case ST_MACRO_11:
     if (record->event.pressed) {
       SEND_STRING(
-        SS_DOWN(X_RSFT) SS_DELAY(25) SS_TAP(X_EQUAL) SS_DELAY(25) SS_UP(X_RSFT) SS_TAP(X_EQUAL)SS_DELAY(25) SS_TAP(X_SPACE)
+        SS_DOWN(X_RSFT) SS_DELAY(25) SS_TAP(X_EQUAL) SS_DELAY(25) SS_UP(X_RSFT) SS_TAP(X_EQUAL)SS_DELAY(25) SS_TAP(X_SPACE))
     }
     break;
     case ST_MACRO_12:
