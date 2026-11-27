@@ -840,7 +840,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
         SS_DOWN(X_RSFT) SS_DELAY(25) SS_TAP(X_EQUAL) SS_DELAY(25) SS_UP(X_RSFT) SS_TAP(X_EQUAL)SS_DELAY(25) SS_TAP(X_SPACE));
     }
     break;
-    case ST_MACRO_12:z
+    case ST_MACRO_12:
     if (record->event.pressed) {
       SEND_STRING(SS_TAP(X_EQUAL)SS_DELAY(25) SS_TAP(X_EQUAL)SS_DELAY(25) SS_TAP(X_SPACE));
     }
