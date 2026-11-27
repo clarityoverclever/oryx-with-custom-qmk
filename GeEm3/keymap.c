@@ -837,10 +837,10 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
     case ST_MACRO_11:
     if (record->event.pressed) {
       SEND_STRING(
-        SS_DOWN(X_RSFT) SS_DELAY(25) SS_TAP(X_EQUAL) SS_DELAY(25) SS_UP(X_RSFT) SS_TAP(X_EQUAL)SS_DELAY(25) SS_TAP(X_SPACE))
+        SS_DOWN(X_RSFT) SS_DELAY(25) SS_TAP(X_EQUAL) SS_DELAY(25) SS_UP(X_RSFT) SS_TAP(X_EQUAL)SS_DELAY(25) SS_TAP(X_SPACE));
     }
     break;
-    case ST_MACRO_12:
+    case ST_MACRO_12:z
     if (record->event.pressed) {
       SEND_STRING(SS_TAP(X_EQUAL)SS_DELAY(25) SS_TAP(X_EQUAL)SS_DELAY(25) SS_TAP(X_SPACE));
     }
