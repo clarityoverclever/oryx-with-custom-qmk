@@ -2,7 +2,7 @@
 #define RGB_MATRIX_TIMEOUT 300000
 
 #define USB_SUSPEND_WAKEUP_DELAY 0
-#define SERIAL_NUMBER "GeEm3/v6lmEb"
+#define SERIAL_NUMBER "GeEm3/Xb5e9x"
 #define LAYER_STATE_8BIT
 #define COMBO_COUNT 3
 
