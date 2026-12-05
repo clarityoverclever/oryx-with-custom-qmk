@@ -11,7 +11,6 @@
 enum custom_keycodes {
   RGB_SLD = ZSA_SAFE_RANGE,
   PLUS_MINS,
-  MD_GRAVE,
   HSV_168_255_255,
   ST_MACRO_0,
   ST_MACRO_1,
